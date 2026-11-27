@@ -10,7 +10,6 @@
 An end-to-end Data Analytics and Machine Learning capstone project analyzing **2,000+ e-commerce order records** to uncover revenue drivers, identify discount-induced margin erosion, segment customers by purchasing behavior, and predict customer churn.
 
 * **📓 Interactive Notebook:** `Ecommerce_Analytics_Capstone.ipynb`
-* **📊 Live Looker Studio Dashboard:** *[Paste your Looker Studio public share link here]*
 * **🌐 Interactive Plotly Dashboard:** `Ecommerce_Executive_Dashboard.html`
 
 ---
